@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Generator Perangkat Ajar IPS Fase D · Catatan Guru IPS</title>
+<meta name="description" content="Generator perangkat ajar IPS Fase D: Prota, Promes, KKTP, Modul Ajar, dan Tugas Mandiri. Dikembangkan oleh Catur Pamungkas, S.Pd.,Gr. (toer.my.id)">
+<meta name="author" content="Catur Pamungkas, S.Pd.,Gr.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef4fb;--ink:#0b2239;--mute:#587089;--glass:rgba(255,255,255,.74);--line:rgba(11,34,57,.13);--acc:#0a8f8a;--acc2:#6d5dfc;--glow:rgba(10,143,138,.22);--vio:rgba(109,93,252,.16);box-sizing:border-box}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#060d1a;--ink:#e8f1fb;--mute:#8fa6bf;--glass:rgba(16,30,52,.62);--line:rgba(140,190,255,.17);--acc:#2ee6d6;--acc2:#8b7bff;--glow:rgba(46,230,214,.2);--vio:rgba(139,123,255,.22)}}
+:root[data-theme="dark"]{--bg:#060d1a;--ink:#e8f1fb;--mute:#8fa6bf;--glass:rgba(16,30,52,.62);--line:rgba(140,190,255,.17);--acc:#2ee6d6;--acc2:#8b7bff;--glow:rgba(46,230,214,.2);--vio:rgba(139,123,255,.22)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 "Public Sans",system-ui,sans-serif;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(55% 45% at 12% 0%,var(--glow),transparent 70%),radial-gradient(45% 40% at 92% 8%,var(--vio),transparent 70%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/46px 46px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/46px 46px;-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%);opacity:.55}
+h1,h2,h3{font-family:Sora,"Public Sans",sans-serif;line-height:1.2;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.hero{padding:30px 0 14px;animation:in .7s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 15px Sora,sans-serif;letter-spacing:.04em}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px;box-shadow:0 0 22px var(--glow)}
+.hero h1{font-size:clamp(28px,5.2vw,50px);font-weight:800;margin:26px 0 10px;background:linear-gradient(100deg,var(--ink) 30%,var(--acc) 70%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;max-width:18ch}
+.hero p{max-width:60ch;color:var(--mute);margin:0 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{font-size:12.5px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.chips span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:7px;box-shadow:0 0 8px var(--acc)}
+.by{font-size:13px;color:var(--mute)}.by a{color:var(--acc);font-weight:600;text-decoration:none}
+#th{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--glass);color:var(--ink);cursor:pointer;font-size:16px}
+nav{display:inline-flex;gap:4px;flex-wrap:wrap;padding:5px;margin:14px 0 16px;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav button{font:600 14px "Public Sans",sans-serif;padding:9px 16px;border-radius:10px;border:0;background:transparent;color:var(--mute);cursor:pointer;transition:background .2s,color .2s}
+nav button:hover{color:var(--ink)}
+nav button[aria-selected="true"]{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;box-shadow:0 4px 18px var(--glow)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(290px,390px) 1fr;gap:20px;align-items:start;padding-bottom:30px}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+.panel{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 40px -18px rgba(5,20,40,.35)}
+.panel h2{font-size:18px;margin-bottom:10px}
+label{display:block;font-weight:600;font-size:13px;margin:12px 0 5px}
+input,select,textarea{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select option{color:#0b2239}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px var(--glow)}
+.chk{display:flex;gap:9px;align-items:center;font-weight:400;margin:7px 0}.chk input{width:auto;accent-color:var(--acc)}
+.btn{font:600 14px "Public Sans",sans-serif;border:0;border-radius:10px;padding:10px 16px;margin:14px 8px 0 0;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2));transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 22px var(--glow)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.sw{display:flex;gap:10px}.sw button{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);cursor:pointer}
+#msg,#msg2{min-height:20px;margin-top:10px;font-size:13px;color:var(--acc)}
+.paper{background:#fff;color:#1b2430;border-radius:14px;padding:30px;overflow-x:auto;box-shadow:0 24px 60px -24px rgba(5,20,40,.45),0 0 0 1px var(--line)}
+.paper .hint{color:#5a6f85}
+footer{padding:10px 20px 34px;color:var(--mute);font-size:13px;text-align:center}footer a{color:var(--acc);font-weight:600;text-decoration:none}
+.hide{display:none}.gate{position:fixed;inset:0;z-index:9;background:rgba(4,10,20,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px}.gcard{max-width:440px;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px}.gcard p{color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body::before,body::after{display:none}.noprint{display:none!important}main{display:block}.wrap{padding:0;max-width:none}.paper{box-shadow:none;padding:0}}
+</style>
+<style id="doccss">
+.doc{font:13px/1.5 Arial,Helvetica,sans-serif;color:#1b2430}
+.doc h2{font-size:17px;margin:0 0 4px;color:var(--c)}.doc h3{font-size:14px;margin:16px 0 6px}
+.doc table{border-collapse:collapse;width:100%;margin:8px 0}
+.doc th,.doc td{border:1px solid #9aa9b8;padding:5px 7px;vertical-align:top;text-align:left}
+.doc th{background:var(--c);color:#fff}.doc td.f{background:var(--c);opacity:.85}
+.doc .ttd{margin-top:22px}.doc .ttd td{border:0;text-align:center;width:50%}
+.doc .cover{border:6px double var(--c);padding:40px 24px;text-align:center;min-height:520px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.doc .cover h1{font-size:28px;color:var(--c);margin:0}.doc .cover img{max-height:90px;margin:0 auto}
+.doc .pb{page-break-before:always;margin-top:26px;border-top:1px dashed #9aa9b8;padding-top:18px}
+.doc .attr{margin-top:20px;font-size:11px;color:#5a6f85;border-top:1px solid #c9d4df;padding-top:6px}
+.doc .box{border:1px solid #9aa9b8;padding:8px 10px;margin:8px 0}
+</style>
+</head>
+<body>
+<div class="gate noprint" id="gate" hidden><div class="gcard"><h2>Ketentuan penggunaan</h2><p>Aplikasi ini gratis untuk keperluan pembelajaran dan dikembangkan oleh Catur Pamungkas, S.Pd.,Gr. (toer.my.id). Mohon tetap mencantumkan sumber dan tidak menjual ulang tanpa izin pengembang.</p><label class="chk"><input type="checkbox" id="ok">Saya mengerti</label><button class="btn" id="okb" disabled>Buka aplikasi</button></div></div>
+<div class="wrap">
+<header class="hero noprint">
+  <div class="top"><div class="logo"><i>CG</i>CATATAN GURU IPS</div><button id="th" aria-label="Ganti tema">◐</button></div>
+  <h1>Generator Perangkat Ajar IPS Fase D</h1>
+  <p>Susun Prota, Promes, KKTP, Modul Ajar, dan Lembar Tugas Mandiri dalam hitungan menit, langsung dari browser.</p>
+  <div class="chips"><span>Tanpa server</span><span>Data tetap di perangkat Anda</span><span>Kelas VII–IX</span></div>
+  <p class="by" style="margin:14px 0 0">Dikembangkan oleh <b>Catur Pamungkas, S.Pd.,Gr.</b> · <a href="https://www.toer.my.id/" target="_blank" rel="noopener">toer.my.id</a></p>
+</header>
+<nav class="noprint" role="tablist" id="tabs"></nav>
+<main>
+  <div class="noprint">
+    <section class="panel hide" id="p-panduan"><h2>Mulai dari sini</h2><p>Isi Identitas, pilih Dokumen, lalu unduh atau cetak hasilnya. Semua data diproses di perangkat Anda.</p></section>
+    <section class="panel hide" id="p-identitas"><h2>Identitas</h2><div id="idf"></div>
+      <label>Logo sekolah (opsional)</label><input type="file" accept="image/*" id="logo">
+      <label>Warna sampul &amp; tabel</label><div class="sw" id="sw"></div></section>
+    <section class="panel hide" id="p-dokumen"><h2>Pilih dokumen</h2>
+      <label for="kls">Kelas</label><select id="kls"><option value="7">Kelas VII</option><option value="8">Kelas VIII</option><option value="9">Kelas IX</option></select>
+      <label for="sem">Semester</label><select id="sem"><option value="all">Semua</option><option value="1">Ganjil</option><option value="2">Genap</option></select>
+      <label>Dokumen</label><div id="dk"></div>
+      <button class="btn" id="dl">Unduh Word (.doc)</button><button class="btn alt" id="pr">Cetak / simpan PDF</button><div id="msg" role="status"></div></section>
+    <section class="panel" id="p-home"><h2>Selamat datang</h2><p style="margin:0 0 6px">Susun perangkat ajar IPS Fase D untuk kelas VII–IX.</p><button class="btn" onclick="show('identitas')">Mulai: isi Identitas</button></section>
+    <section class="panel hide" id="p-materi"><h2>Materi per pekan</h2><label for="m-kls">Kelas</label><select id="m-kls"><option value="7">VII</option><option value="8">VIII</option><option value="9">IX</option></select><label for="m-sem">Semester</label><select id="m-sem"><option value="all">Semua</option><option value="1">Ganjil</option><option value="2">Genap</option></select><button class="btn" id="m-dl">Unduh Word (.doc)</button><button class="btn alt" id="m-pr">Cetak</button><div id="msg3" role="status"></div></section>
+    <section class="panel hide" id="p-soal"><h2>Bank soal uraian</h2><label for="s-kls">Kelas</label><select id="s-kls"><option value="7">VII</option><option value="8">VIII</option><option value="9">IX</option></select><label for="s-top">Topik</label><select id="s-top"></select><label for="s-n">Jumlah soal</label><select id="s-n"><option>6</option><option>9</option><option selected>12</option></select><label class="chk"><input type="checkbox" id="s-k" checked>Sertakan kunci &amp; pedoman jawaban</label><button class="btn" id="s-go">Acak soal</button><button class="btn alt" id="s-dl">Unduh Word (.doc)</button><button class="btn alt" id="s-pr">Cetak</button><div id="msg4" role="status"></div></section>
+    <section class="panel hide" id="p-tugas"><h2>Tugas mandiri</h2><p style="margin:0;color:var(--mute)">Untuk saat guru berhalangan hadir.</p>
+      <label for="t-alasan">Alasan</label><select id="t-alasan"><option>Tugas luar / dinas</option><option>Sakit</option><option>Izin keperluan keluarga</option><option>Pelatihan / kegiatan sekolah</option></select>
+      <label for="t-kls">Kelas</label><select id="t-kls"><option value="7">VII</option><option value="8">VIII</option><option value="9">IX</option></select>
+      <label for="t-top">Materi</label><select id="t-top"></select>
+      <label for="t-pekan">Pekan ke-</label><input id="t-pekan" type="number" min="1" max="18" value="1">
+      <label for="t-tgl">Hari / tanggal</label><input id="t-tgl" placeholder="Senin, 7 Desember 2026">
+      <label for="t-peng">Guru pengganti / piket</label><input id="t-peng">
+      <label for="t-cat">Catatan untuk guru pengganti</label><textarea id="t-cat" rows="2"></textarea>
+      <button class="btn" id="t-go">Buat lembar tugas</button><button class="btn alt" id="t-dl">Unduh Word (.doc)</button><button class="btn alt" id="t-pr">Cetak</button><div id="msg2" role="status"></div></section>
+  </div>
+  <article class="paper" id="paper" aria-live="polite"></article>
+</main>
+<footer class="noprint">© 2026 Catatan Guru IPS · Dibuat oleh Catur Pamungkas, S.Pd.,Gr. · <a href="https://www.toer.my.id/" target="_blank" rel="noopener">toer.my.id</a><br>Isi dokumen adalah draf awal; selaraskan dengan CP, TP, dan ketentuan terbaru dari Kemendikdasmen.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const D={
+7:[{s:1,n:"Ruang dan Interaksi Sosial di Indonesia",tp:"Menganalisis pengaruh kondisi geografis Indonesia terhadap interaksi dan keragaman masyarakat",m:["Letak dan kondisi geografis Indonesia", "Pengaruh lingkungan terhadap pola kehidupan", "Interaksi sosial dalam masyarakat", "Bentuk-bentuk interaksi sosial"]},{s:1,n:"Keragaman Sosial Budaya dan Kohesi Sosial",tp:"Menjelaskan bentuk keragaman dan merancang aksi menjaga kohesi sosial",m:["Suku, agama, dan budaya di Indonesia", "Faktor penyebab keragaman", "Sikap toleransi dan gotong royong", "Upaya menjaga kohesi sosial"]},{s:1,n:"Lembaga Sosial dan Norma di Masyarakat",tp:"Mengidentifikasi lembaga sosial dan norma serta perannya menjaga keteraturan",m:["Pengertian dan jenis lembaga sosial", "Fungsi keluarga, sekolah, dan lembaga agama", "Norma dan nilai sosial", "Penyimpangan sosial dan pengendaliannya"]},{s:2,n:"Kelangkaan dan Pilihan dalam Kegiatan Ekonomi",tp:"Menerapkan konsep kebutuhan, kelangkaan, dan skala prioritas dalam keputusan ekonomi",m:["Kebutuhan dan keinginan", "Kelangkaan sumber daya", "Skala prioritas", "Biaya peluang"]},{s:2,n:"Jejak Kerajaan Hindu-Buddha dan Islam di Nusantara",tp:"Menelaah masuknya pengaruh Hindu-Buddha dan Islam serta warisannya pada budaya lokal",m:["Masuknya Hindu-Buddha", "Kerajaan Hindu-Buddha dan peninggalannya", "Masuknya Islam ke Nusantara", "Akulturasi budaya lokal"]},{s:2,n:"Kegiatan Produksi, Distribusi, dan Konsumsi",tp:"Menganalisis keterkaitan produksi, distribusi, dan konsumsi dalam kehidupan sehari-hari",m:["Pengertian dan tujuan produksi", "Saluran distribusi", "Perilaku konsumsi bijak", "Keterkaitan ketiga kegiatan"]}],
+8:[{s:1,n:"Dinamika Kependudukan dan Mobilitas",tp:"Menganalisis dinamika penduduk dan dampaknya terhadap kehidupan sosial ekonomi",m:["Jumlah, komposisi, dan persebaran penduduk", "Kelahiran, kematian, dan migrasi", "Penyebab dan dampak urbanisasi", "Kebijakan kependudukan"]},{s:1,n:"Perubahan Sosial dan Dampak Globalisasi",tp:"Mengevaluasi dampak globalisasi terhadap perubahan sosial dan budaya",m:["Bentuk dan penyebab perubahan sosial", "Globalisasi dan media digital", "Dampak positif dan negatif globalisasi", "Menyaring pengaruh budaya asing"]},{s:1,n:"Konflik Sosial dan Integrasi",tp:"Menganalisis penyebab konflik sosial serta upaya penyelesaian dan integrasi",m:["Penyebab konflik sosial", "Bentuk dan dampak konflik", "Mediasi dan penyelesaian damai", "Integrasi sosial"]},{s:2,n:"Pelaku Ekonomi, Pasar, dan Harga",tp:"Menjelaskan peran pelaku ekonomi serta pembentukan harga di pasar",m:["Rumah tangga, perusahaan, dan pemerintah", "Pasar dan jenisnya", "Permintaan dan penawaran", "Pembentukan harga"]},{s:2,n:"Kolonialisme, Perlawanan, dan Pergerakan Nasional",tp:"Menelaah kolonialisme dan perlawanan hingga lahirnya pergerakan nasional",m:["Kedatangan bangsa Eropa", "Tanam paksa dan eksploitasi", "Perlawanan daerah", "Organisasi pergerakan nasional"]},{s:2,n:"Pendudukan Jepang dan Menuju Kemerdekaan",tp:"Menelaah masa pendudukan Jepang dan proses menuju kemerdekaan",m:["Kedatangan dan kebijakan Jepang", "Dampak pendudukan bagi rakyat", "Persiapan kemerdekaan (BPUPKI, PPKI)", "Proklamasi 17 Agustus 1945"]}],
+9:[{s:1,n:"Interdependensi Antarruang dan Kerja Sama ASEAN",tp:"Menganalisis keterkaitan antarruang dan peran kerja sama ASEAN",m:["Keterkaitan antarwilayah", "Letak dan potensi negara ASEAN", "Bentuk kerja sama ASEAN", "Peran Indonesia di ASEAN"]},{s:1,n:"Perdagangan, Ekonomi Digital, dan Pembangunan",tp:"Mengkaji perdagangan dan ekonomi digital serta pengaruhnya terhadap pembangunan",m:["Perdagangan antardaerah dan internasional", "Ekonomi digital dan UMKM", "Indikator pembangunan", "Pembangunan berkelanjutan"]},{s:1,n:"Sumber Daya dan Keberlanjutan Lingkungan",tp:"Menganalisis pemanfaatan sumber daya dan upaya menjaga keberlanjutan lingkungan",m:["Jenis sumber daya alam", "Pemanfaatan dan eksploitasi", "Dampak kerusakan lingkungan", "Upaya pelestarian"]},{s:2,n:"Dari Proklamasi hingga Reformasi",tp:"Menelaah peristiwa penting sejak Proklamasi hingga Reformasi dan maknanya",m:["Mempertahankan kemerdekaan", "Demokrasi Liberal dan Orde Lama", "Orde Baru", "Reformasi 1998"]},{s:2,n:"Ketahanan Masyarakat dan Perubahan Sosial",tp:"Merancang tindakan memperkuat ketahanan masyarakat menghadapi perubahan sosial",m:["Konsep ketahanan masyarakat", "Tantangan sosial masa kini", "Modal sosial dan gotong royong", "Peran generasi muda"]},{s:2,n:"Kewirausahaan dan Peluang Ekonomi Lokal",tp:"Merancang gagasan usaha yang memanfaatkan potensi lokal",m:["Jiwa kewirausahaan", "Potensi ekonomi lokal", "Perencanaan usaha sederhana", "Pemasaran dan literasi keuangan"]}]};
+const romawi={7:"VII",8:"VIII",9:"IX"};
+const COL=["#0a8f8a","#1f5fbf","#7a3fb0","#c2410c"];
+const S={tab:"home",so:null,id:{guru:"",nip:"",kepsek:"",nipk:"",sekolah:"",tempat:"",tahun:"2026/2027",warna:COL[0],logo:""},kelas:"7",sem:"all",docs:{cover:true,prota:true,promes:false,kktp:false,modul:false},tugas:null};
+const F=[["guru","Nama guru (beserta gelar)"],["nip","NIP guru"],["kepsek","Nama kepala sekolah"],["nipk","NIP kepala sekolah"],["sekolah","Nama sekolah"],["tempat","Tempat penandatanganan"],["tahun","Tahun pelajaran"]];
+try{const v=JSON.parse(localStorage.getItem("cgips-id")||"null");if(v)Object.assign(S.id,v)}catch(e){}
+const save=()=>{try{localStorage.setItem("cgips-id",JSON.stringify(S.id))}catch(e){}};
+const tp=(k,s)=>D[k].filter(t=>s==="all"||t.s==s);
+const attr=()=>`<div class="attr">Draf dihasilkan melalui Generator Perangkat Ajar IPS — dikembangkan oleh Catur Pamungkas, S.Pd.,Gr. · Catatan Guru IPS (toer.my.id)</div>`;
+const ttd=()=>{const i=S.id;return `<table class="ttd"><tr><td>Mengetahui,<br>Kepala ${esc(i.sekolah||"Sekolah")}<br><br><br><br><b><u>${esc(i.kepsek||"………………")}</u></b><br>NIP. ${esc(i.nipk||"………………")}</td><td>${esc(i.tempat||"………")}, ………………<br>Guru Mata Pelajaran IPS<br><br><br><br><b><u>${esc(i.guru||"………………")}</u></b><br>NIP. ${esc(i.nip||"………………")}</td></tr></table>`};
+const hd=(t,k)=>`<h2>${t}</h2><div>IPS · Fase D · Kelas ${romawi[k]} · ${esc(S.id.sekolah||"Nama sekolah")} · TP ${esc(S.id.tahun)}</div>`;
+const sm=s=>s==1?"Ganjil":"Genap";
+function cover(k){const i=S.id;return `<section class="cover">${i.logo?`<img src="${i.logo}" alt="Logo sekolah">`:""}<div><b>MODUL AJAR</b></div><h1>ILMU PENGETAHUAN SOSIAL (IPS)</h1><div>FASE D · KELAS ${romawi[k]}</div><div>Tahun Pelajaran ${esc(i.tahun)}</div><h3>${esc((i.sekolah||"NAMA SEKOLAH").toUpperCase())}</h3><div>Disusun oleh:<br><b>${esc(i.guru||"Nama guru")}</b></div><div>Kepala Sekolah:<br><b>${esc(i.kepsek||"Nama kepala sekolah")}</b></div></section>`}
+function prota(k,s){let r=tp(k,s).map((t,n)=>`<tr><td>${sm(t.s)}</td><td>${n+1}</td><td>${esc(t.n)}</td><td>${esc(t.tp)}</td><td>16 JP</td></tr>`).join("");return hd("PROGRAM TAHUNAN (PROTA)",k)+`<table><tr><th>Semester</th><th>No</th><th>Topik</th><th>Tujuan pembelajaran</th><th>Alokasi</th></tr>${r}</table>`+ttd()}
+function promes(k,s){const ss=s==="all"?[1,2]:[+s];let o=hd("PROGRAM SEMESTER (PROMES)",k)+`<p>Asumsi: 4 JP per pekan, 18 pekan efektif per semester. Sesuaikan dengan kalender pendidikan sekolah.</p>`;
+for(const x of ss){const ts=tp(k,x);const rows=ts.map((t,n)=>[t.n,n*4+1,n*4+4]).concat([["Asesmen sumatif, remedial, pengayaan",13,16],["Cadangan dan kegiatan akhir semester",17,18]]);
+o+=`<h3>Semester ${sm(x)}</h3><table><tr><th>Kegiatan</th>${Array.from({length:18},(_,i)=>`<th>${i+1}</th>`).join("")}</tr>`+rows.map(r=>`<tr><td>${esc(r[0])}</td>${Array.from({length:18},(_,i)=>`<td class="${i+1>=r[1]&&i+1<=r[2]?"f":""}"></td>`).join("")}</tr>`).join("")+`</table>`}
+return o+ttd()}
+function kktp(k,s){let o=hd("KRITERIA KETERCAPAIAN TUJUAN PEMBELAJARAN (KKTP)",k);for(const t of tp(k,s))o+=`<h3>${esc(t.n)}</h3><p><i>${esc(t.tp)}</i></p><table><tr><th>Level</th><th>Deskripsi kriteria</th></tr><tr><td>Perlu bimbingan</td><td>Menyebutkan sebagian istilah dan fakta pada topik ini dengan bantuan guru.</td></tr><tr><td>Cukup</td><td>Menjelaskan konsep utama topik dengan contoh sederhana.</td></tr><tr><td>Baik</td><td>Menghubungkan konsep dengan kondisi nyata di sekitar dan menjelaskan sebab-akibatnya.</td></tr><tr><td>Sangat baik</td><td>Menganalisis, menilai, dan merancang tindak lanjut yang tepat berdasarkan bukti.</td></tr></table>`;return o+ttd()}
+function modul(k,s){let o=hd("MODUL AJAR — PEMBELAJARAN MENDALAM",k);for(const t of tp(k,s))o+=`<div class="pb"><h3>${esc(t.n)}</h3><table><tr><th>Komponen</th><th>Uraian</th></tr><tr><td>Tujuan pembelajaran</td><td>${esc(t.tp)}.</td></tr><tr><td>Pemahaman bermakna</td><td>Peserta didik memahami bahwa topik ini berkaitan langsung dengan kehidupan masyarakat di sekitar mereka.</td></tr><tr><td>Pertanyaan pemantik</td><td>Apa contoh nyata “${esc(t.n.toLowerCase())}” di lingkungan tempat tinggalmu, dan mengapa hal itu penting?</td></tr><tr><td>Memahami</td><td>Mengamati sumber (teks, peta, data, atau gambar), mencatat temuan, dan berdiskusi untuk membangun pemahaman awal.</td></tr><tr><td>Mengaplikasi</td><td>Mengerjakan studi kasus atau proyek mini berkelompok yang menerapkan konsep pada situasi lokal.</td></tr><tr><td>Merefleksi</td><td>Menulis refleksi singkat: apa yang dipelajari, apa yang masih sulit, dan tindakan apa yang dapat dilakukan.</td></tr><tr><td>Asesmen</td><td>Formatif: pengamatan dan kuis singkat. Sumatif: produk atau tes uraian sesuai KKTP.</td></tr></table></div>`;return o+ttd()}
+const DOCS={cover:["Sampul",cover],prota:["Prota",prota],promes:["Promes",promes],kktp:["KKTP",kktp],modul:["Modul ajar",modul]};
+function tugasDoc(T){const t=D[T.k][T.i];const i=S.id;return `<h2>LEMBAR TUGAS MANDIRI</h2><div>IPS · Kelas ${romawi[T.k]} · ${esc(i.sekolah||"Nama sekolah")} · TP ${esc(i.tahun)}</div>
+<h3>A. Informasi</h3><table><tr><td>Hari / tanggal</td><td>${esc(T.tgl||"………")}</td></tr><tr><td>Alasan guru berhalangan</td><td>${esc(T.alasan)}</td></tr><tr><td>Guru pengganti / piket</td><td>${esc(T.peng||"………")}</td></tr><tr><td>Materi · pekan</td><td>${esc(t.n)} · pekan ke-${esc(T.pekan)}</td></tr></table>
+<h3>B. Petunjuk bagi guru pengganti</h3><div class="box">1. Bagikan lembar ini dan pastikan semua peserta didik mengerjakan secara mandiri.<br>2. Catat kehadiran dan kumpulkan hasil kerja pada akhir jam pelajaran.<br>3. Serahkan hasil dan catatan kelas kepada ${esc(i.guru||"guru mata pelajaran")}.${T.cat?`<br>4. Catatan: ${esc(T.cat)}`:""}</div>
+<h3>C. Tujuan pembelajaran</h3><p>${esc(t.tp)}.</p>
+<h3>D. Tugas peserta didik</h3><ol><li>Tuliskan tiga hal penting yang kamu pahami tentang “${esc(t.n)}”.</li><li>Berikan satu contoh dari lingkungan sekitarmu yang berkaitan dengan topik ini, lalu jelaskan hubungannya.</li><li>Buat ringkasan atau peta konsep satu halaman tentang topik ini.</li><li>Jelaskan bagaimana topik ini memengaruhi kehidupan masyarakat di daerahmu.</li></ol>
+<h3>E. Refleksi</h3><p>Bagian apa yang paling mudah dan paling sulit kamu pahami hari ini? ………………………………………</p>
+<h3>F. Rubrik</h3><table><tr><th>Aspek</th><th>Skor 1</th><th>Skor 2</th><th>Skor 3</th><th>Skor 4</th></tr><tr><td>Ketepatan konsep</td><td>Banyak keliru</td><td>Sebagian tepat</td><td>Tepat</td><td>Tepat dan mendalam</td></tr><tr><td>Contoh dan keterkaitan</td><td>Tidak ada</td><td>Kurang relevan</td><td>Relevan</td><td>Relevan dan kritis</td></tr><tr><td>Kerapian dan ketepatan waktu</td><td>Kurang</td><td>Cukup</td><td>Baik</td><td>Sangat baik</td></tr></table>`+ttd()}
+function wrap(h){return `<div class="doc" style="--c:${S.id.warna}">${h}${attr()}</div>`}
+function render(){const p=$("#paper");let h="";
+if(S.tab==="panduan")h=`<div class="doc" style="--c:${S.id.warna}"><h2>Panduan Penggunaan</h2><ol><li><b>Identitas.</b> Isi nama guru, NIP, kepala sekolah, sekolah, tempat tanda tangan, dan tahun pelajaran. Pilih warna dan unggah logo bila perlu.</li><li><b>Sampul.</b> Pratinjau sampul mengikuti data Identitas.</li><li><b>Dokumen.</b> Pilih kelas, semester, lalu centang Prota, Promes, KKTP, atau Modul ajar.</li><li><b>Unduh.</b> Simpan sebagai file HTML yang bisa dibuka dan diedit di Word, atau cetak dan simpan sebagai PDF.</li><li><b>Tugas mandiri.</b> Buat lembar tugas untuk guru pengganti saat Anda berhalangan.</li></ol><div class="box">Catatan: topik dan tujuan pembelajaran adalah contoh awal. Cocokkan dengan CP, TP, dan kalender pendidikan yang berlaku di sekolah Anda.</div></div>`;
+else if(S.tab==="identitas")h=wrap(cover(S.kelas));
+else if(S.tab==="dokumen"){const sel=Object.keys(DOCS).filter(x=>S.docs[x]);h=sel.length?wrap(sel.map((x,n)=>(n?`<div class="pb"></div>`:"")+DOCS[x][1](S.kelas,S.sem)).join("")):`<p class="hint">Centang minimal satu dokumen.</p>`}
+else if(S.tab==="home")h=wrap(home());else if(S.tab==="materi")h=wrap(materi($("#m-kls").value,$("#m-sem").value));else if(S.tab==="soal")h=S.so?wrap(soalDoc()):"";else if(S.tab==="tugas")h=S.tugas?wrap(tugasDoc(S.tugas)):`<p class="hint">Pilih materi dan pekan, lalu tekan “Buat lembar tugas”. Nama guru, sekolah, dan tahun pelajaran diambil dari Identitas.</p>`;
+p.innerHTML=h}
+var show=function(t){S.tab=t;document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));["home","panduan","identitas","dokumen","materi","soal","tugas"].forEach(x=>$("#p-"+x).classList.toggle("hide",x!==t));render()};
+[["home","Home"],["panduan","Panduan"],["identitas","Identitas & Sampul"],["dokumen","Dokumen"],["materi","Materi"],["soal","Bank Soal"],["tugas","Tugas Mandiri"]].forEach(([t,l])=>{const b=document.createElement("button");b.textContent=l;b.dataset.t=t;b.setAttribute("role","tab");b.onclick=()=>show(t);$("#tabs").appendChild(b)});
+$("#idf").innerHTML=F.map(([k,l])=>`<label for="f-${k}">${l}</label><input id="f-${k}" data-k="${k}" value="${esc(S.id[k])}">`).join("");
+$("#idf").addEventListener("input",e=>{S.id[e.target.dataset.k]=e.target.value;save();render()});
+$("#sw").innerHTML=COL.map(c=>`<button style="background:${c}" aria-label="Warna ${c}" data-c="${c}"></button>`).join("");
+$("#sw").onclick=e=>{const c=e.target.dataset.c;if(c){S.id.warna=c;save();render()}};
+$("#logo").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{S.id.logo=r.result;render()};r.readAsDataURL(f)};
+$("#dk").innerHTML=Object.entries(DOCS).map(([k,v])=>`<label class="chk"><input type="checkbox" data-d="${k}" ${S.docs[k]?"checked":""}>${v[0]}</label>`).join("");
+$("#dk").onchange=e=>{S.docs[e.target.dataset.d]=e.target.checked;render()};
+$("#kls").onchange=e=>{S.kelas=e.target.value;render()};$("#sem").onchange=e=>{S.sem=e.target.value;render()};
+function topics(){$("#t-top").innerHTML=D[$("#t-kls").value].map((t,i)=>`<option value="${i}">${esc(t.n)}</option>`).join("")}
+$("#t-kls").onchange=topics;topics();
+$("#t-go").onclick=()=>{S.tugas={alasan:$("#t-alasan").value,k:$("#t-kls").value,i:+$("#t-top").value,pekan:$("#t-pekan").value,tgl:$("#t-tgl").value,peng:$("#t-peng").value,cat:$("#t-cat").value};render()};
+function dl(id){const c=S.id.warna,css=$("#doccss").textContent.split("var(--c)").join(c),body=$("#paper").innerHTML;
+const html=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>Perangkat Ajar IPS</title><style>@page{size:A4;margin:2cm}${css}</style></head><body>${body}</body></html>`;
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff",html],{type:"application/msword"}));a.download=`perangkat-ajar-ips-${S.tab}.doc`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);$(id).textContent="File Word (.doc) diunduh. Buka dengan Microsoft Word atau LibreOffice."}
+const pr=id=>{try{window.print()}catch(e){$(id).textContent="Cetak tidak tersedia di tampilan ini."}};
+$("#dl").onclick=()=>dl("#msg");$("#pr").onclick=()=>pr("#msg");$("#t-dl").onclick=()=>dl("#msg2");$("#t-pr").onclick=()=>pr("#msg2");
+
+const home=()=>`<h2>Perangkat Ajar IPS Fase D</h2><p>Kurikulum Merdeka · Pembelajaran Mendalam · Kelas VII–IX</p><div class="box"><b>Catur Pamungkas, S.Pd.,Gr.</b><br>Guru &amp; Content Creator · Social Science Educator, EdTech Enthusiast, CPNS Mentor<br><a href="https://www.toer.my.id/">toer.my.id</a></div><div class="box"><b>Hak cipta &amp; ketentuan.</b> Gratis untuk keperluan pembelajaran. Mohon cantumkan sumber dan jangan menjual ulang tanpa izin pengembang.</div><p>Mulai dengan mengisi tab Identitas &amp; Sampul, lalu pilih dokumen yang dibutuhkan.</p>`;
+const KG=["Mengamati sumber dan berdiskusi","Mengerjakan studi kasus","Proyek mini berkelompok","Refleksi dan asesmen formatif"];
+function materi(k,s){let o=hd("MATERI PEMBELAJARAN PER PEKAN",k);for(const x of(s==="all"?[1,2]:[+s])){o+=`<h3>Semester ${sm(x)}</h3><table><tr><th>Pekan</th><th>Modul</th><th>Materi pokok</th><th>Indikator</th><th>Kegiatan</th></tr>`+tp(k,x).map((t,n)=>t.m.map((m,j)=>`<tr><td>${n*4+j+1}</td><td>${j?"":esc(t.n)}</td><td>${esc(m)}</td><td>Peserta didik mampu menjelaskan dan mengaitkan “${esc(m.toLowerCase())}” dengan konteks sekitar.</td><td>${KG[j]}</td></tr>`).join("")).join("")+`</table>`}return o+ttd()}
+function pool(t){const m=t.m,n=t.n;return[
+["C1",`Sebutkan pengertian atau ciri utama ${m[0].toLowerCase()}.`,`Menyebutkan pengertian atau ciri ${m[0].toLowerCase()} dengan benar.`],
+["C2",`Jelaskan dengan kata-katamu sendiri apa yang dimaksud ${m[1].toLowerCase()}.`,`Menjelaskan ${m[1].toLowerCase()} secara runtut dan sesuai konsep.`],
+["C2",`Berikan dua contoh ${m[2].toLowerCase()} di lingkungan sekitarmu, lalu jelaskan alasannya.`,`Dua contoh relevan disertai alasan yang logis.`],
+["C3",`Survei terhadap 200 warga tentang ${m[3].toLowerCase()} menunjukkan 120 warga merasakan dampaknya. Hitung persentasenya dan tafsirkan maknanya.`,`120 ÷ 200 × 100% = 60%. Lebih dari separuh warga terdampak sehingga topik ini perlu mendapat perhatian.`],
+["C3",`Gunakan konsep ${m[0].toLowerCase()} untuk menjelaskan satu peristiwa nyata yang kamu amati di daerahmu.`,`Peristiwa nyata dikaitkan tepat dengan konsep.`],
+["C4",`Analisislah hubungan antara ${m[0].toLowerCase()} dan ${m[1].toLowerCase()}.`,`Menunjukkan keterkaitan sebab-akibat atau saling memengaruhi dengan alasan.`],
+["C4",`Bandingkan ${m[2].toLowerCase()} dengan ${m[3].toLowerCase()}: tuliskan satu persamaan dan satu perbedaan.`,`Satu persamaan dan satu perbedaan yang tepat.`],
+["C4",`Jelaskan sebab dan akibat yang berkaitan dengan ${m[0].toLowerCase()} menggunakan satu contoh.`,`Sebab dan akibat dijelaskan runtut dengan contoh yang sesuai.`],
+["C5",`Menurutmu, seberapa besar pengaruh ${m[1].toLowerCase()} bagi kehidupan masyarakat? Berikan penilaian beserta dua alasan.`,`Penilaian jelas didukung dua alasan berbasis bukti.`],
+["C5",`Evaluasilah satu kebiasaan atau kebijakan di sekitarmu yang berkaitan dengan ${m[2].toLowerCase()}.`,`Kebiasaan/kebijakan dinilai kelebihan dan kekurangannya, lalu diberi saran.`],
+["C6",`Rancanglah aksi sederhana di sekolahmu terkait ${m[3].toLowerCase()}: tujuan, langkah, dan indikator keberhasilan.`,`Rancangan memuat tujuan, langkah realistis, dan indikator terukur.`],
+["C6",`Susunlah peta konsep yang menghubungkan seluruh materi “${n}” dan jelaskan alurnya.`,`Peta konsep memuat semua materi pokok dengan hubungan yang benar.`]]}
+function mkSoal(){S.so={k:$("#s-kls").value,i:+$("#s-top").value,n:+$("#s-n").value,kunci:$("#s-k").checked,seed:Math.random()};render()}
+function soalDoc(){const{k,i,n,kunci}=S.so,t=D[k][i];let q=pool(t).map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).slice(0,n).map(x=>x[1]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
+const c=l=>q.filter(x=>l.includes(x[0])).length;
+let o=hd("LATIHAN SOAL URAIAN",k)+`<p><b>Topik:</b> ${esc(t.n)}<br><b>Tujuan:</b> ${esc(t.tp)}.<br>Komposisi: LOTS (C1–C2) ${c(["C1","C2"])}, MOTS (C3) ${c(["C3"])}, HOTS (C4–C6) ${c(["C4","C5","C6"])}.</p><p>Nama: ……………………… Kelas: ………</p><ol>`+q.map(x=>`<li>${x[1]} <i>(${x[0]})</i></li>`).join("")+`</ol>`;
+if(kunci)o+=`<div class="pb"><h3>Kunci dan pedoman jawaban</h3><table><tr><th>No</th><th>Level</th><th>Pedoman jawaban</th><th>Skor</th></tr>`+q.map((x,j)=>`<tr><td>${j+1}</td><td>${x[0]}</td><td>${x[2]}</td><td>4</td></tr>`).join("")+`</table><p>Skor akhir = (skor diperoleh ÷ ${q.length*4}) × 100. Jawaban boleh bervariasi selama sesuai konsep.</p></div>`;
+return o+ttd()}
+function sTop(){$("#s-top").innerHTML=D[$("#s-kls").value].map((t,i)=>`<option value="${i}">${esc(t.n)}</option>`).join("")}
+sTop();["s-kls"].forEach(x=>$("#"+x).addEventListener("change",()=>{sTop();mkSoal()}));["s-top","s-n","s-k"].forEach(x=>$("#"+x).addEventListener("change",mkSoal));$("#s-go").onclick=mkSoal;
+["m-kls","m-sem"].forEach(x=>$("#"+x).addEventListener("change",render));
+$("#m-dl").onclick=()=>dl("#msg3");$("#m-pr").onclick=()=>pr("#msg3");$("#s-dl").onclick=()=>dl("#msg4");$("#s-pr").onclick=()=>pr("#msg4");
+const _show=show;show=function(t){if(t==="soal"&&!S.so){S.tab=t;mkSoal()}_show(t)};
+try{if(!localStorage.getItem("cgips-ok"))$("#gate").hidden=false}catch(e){}
+$("#ok").onchange=e=>$("#okb").disabled=!e.target.checked;
+$("#okb").onclick=()=>{$("#gate").hidden=true;try{localStorage.setItem("cgips-ok","1")}catch(e){}};
+$("#th").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+show("home");
+</script>
+</body>
+</html>
